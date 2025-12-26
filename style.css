@@ -1,0 +1,52 @@
+/* العام */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffaf0;
+    color: #333;
+}
+
+/* الرأس */
+.hero {
+    background-color: #6c4f3d;
+    color: #fff;
+    text-align: center;
+    padding: 50px;
+}
+.hero h1 {
+    font-size: 2.5em;
+}
+
+/* قسم عن المقهى */
+.about {
+    padding: 30px;
+    text-align: center;
+}
+
+/* قائمة المشروبات */
+.menu {
+    background-color: #f7efe5;
+    padding: 30px;
+    text-align: center;
+}
+.menu .items {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.menu .item {
+    background: #fff;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+/* الفوتر */
+footer {
+    background: #6c4f3d;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
